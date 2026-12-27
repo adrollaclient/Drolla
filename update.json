@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.0/Drolla_Client_v1.0.0.zip",
-  "sha256": "c9ecd97051a9700ed9be3d8726207c25c360f3dbfb375dfda75668c9fa64780d",
-  "notes": "Drolla ist fertig: Das ist die erste richtige Version, v1.0.0!\nDanke, dass du schon bei den Vorabversionen dabei warst.\nDeine Konten, Profile und Einstellungen bleiben, wie sie sind.",
-  "signature": "MeHSCCzLxXsUIBQIsjQKT8KCUkzuPz8cO5N6GKGzOglqh2BnlG1HhEeg4BG+/XL/+/u2HGhqNBmWMECEhMtmDg=="
+  "version": "1.0.1",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.1/Drolla_Client_v1.0.1.zip",
+  "sha256": "b77ce7f15dadb9de43ae449e3f43e33beb4ed790326d0f752ffc03e5cbdcfc2d",
+  "notes": "Neu: Drolla Boost 1.0.0 für Minecraft 26.4 und 26.4.1.\nLeiste, Chat und Anzeigen brauchen weniger Rechenzeit. Das hilft vor allem auf PCs mit starker Grafikkarte.\nAusschalten kannst du es im Spiel mit F9 unter Mehr bei HUD sparen.",
+  "signature": "DZ6qnTLF1zVAJGpQ4n7YsNHGQcxCst9xCXMjM69JnxQ0YBiN70VJi3y6Ai1jqS0ggh5dQY/FJpn/QNy3cEHBAA=="
 }
