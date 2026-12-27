@@ -1,7 +1,7 @@
 {
-  "version": "pre-110",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-110/Drolla_Client_v_pre-110.zip",
-  "sha256": "b77111b8cca24435fb011c92a7baba6f6cf93b9da747c199a3bef1e916f76dfe",
-  "notes": "Freundesanfragen landen jetzt immer beim richtigen Spieler, auch wenn der Name früher jemand anderem gehört hat.",
-  "signature": "u/IcKAB78wndMTDXHzYPHXZSDZk6T8NOyt90vLvGzMiYz4wXcGR+oeR8TTmkRuWFzbUeOrwdnXQCK+Hc6ebABw=="
+  "version": "1.0.0",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.0/Drolla_Client_v1.0.0.zip",
+  "sha256": "c9ecd97051a9700ed9be3d8726207c25c360f3dbfb375dfda75668c9fa64780d",
+  "notes": "Drolla ist fertig: Das ist die erste richtige Version, v1.0.0!\nDanke, dass du schon bei den Vorabversionen dabei warst.\nDeine Konten, Profile und Einstellungen bleiben, wie sie sind.",
+  "signature": "MeHSCCzLxXsUIBQIsjQKT8KCUkzuPz8cO5N6GKGzOglqh2BnlG1HhEeg4BG+/XL/+/u2HGhqNBmWMECEhMtmDg=="
 }
