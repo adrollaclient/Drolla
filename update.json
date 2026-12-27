@@ -1,7 +1,7 @@
 {
-  "version": "pre-109",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-109/Drolla_Client_v_pre-109.zip",
-  "sha256": "4ba9b4144298239dcf9918520b47173515bc000f5be156834bd91da473357834",
-  "notes": "Sicherer Chat: Der Sicherheitscode ist jetzt 40 Ziffern lang. Hat ein Freund einen neuen Schlüssel, wird erst nach deiner Bestätigung wieder gesendet. Bis dein Freund auch aktualisiert hat, zeigt ihr verschiedene Codes.\nGespeicherte Konten bleiben erhalten, auch wenn ihre Datei beim Start kurz gesperrt ist.\nSehr langsame Server halten die Serverliste nicht mehr auf.",
-  "signature": "D0Tlo/OPSGxT6SwtjHW/nC5YJP0SVi585Kgn3AQNdulw6ZJ2BPX7jVkOo+41sfqFv05KIN76hbg5ch/p96icBw=="
+  "version": "pre-110",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-110/Drolla_Client_v_pre-110.zip",
+  "sha256": "b77111b8cca24435fb011c92a7baba6f6cf93b9da747c199a3bef1e916f76dfe",
+  "notes": "Freundesanfragen landen jetzt immer beim richtigen Spieler, auch wenn der Name früher jemand anderem gehört hat.",
+  "signature": "u/IcKAB78wndMTDXHzYPHXZSDZk6T8NOyt90vLvGzMiYz4wXcGR+oeR8TTmkRuWFzbUeOrwdnXQCK+Hc6ebABw=="
 }
