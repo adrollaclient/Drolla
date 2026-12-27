@@ -29,7 +29,7 @@ const MON = {Januar: 'January', Februar: 'February', 'März': 'March', April: 'A
 window.I18N_RX = [
   [/^\d{1,3}(\.\d{3})+$/, m => NUM(m)],
   [/^(\d+),(\d) MB$/, '$1.$2 MB'],
-  [/^Version (pre-\d+) für Windows 10 und 11, Setup (\d+),(\d) MB$/, 'Version $1 for Windows 10 and 11, setup $2.$3 MB'],
+  [/^Version ([\d.]+) für Windows 10 und 11, Setup (\d+),(\d) MB$/, 'Version $1 for Windows 10 and 11, setup $2.$3 MB'],
 ];
 </script>
 </head>
