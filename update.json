@@ -1,7 +1,7 @@
 {
-  "version": "pre-106",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-106/Drolla_Client_v_pre-106.zip",
-  "sha256": "c948d4d28b06c912ffc891365d7fa89fed8e11f5cb99a9ba219c6c8c5430c8fc",
-  "notes": "Neu: Drolla Boost ist eingebaut, Drollas eigene FPS-Mod für Fabric. In 26.4 und 26.4.1 öffnet F9 das Boost-Menü, in 1.20 bis 26.3 läuft die kleinere Klassik-Version ohne Menü. Ausschalten kannst du sie unter Setup. Repariert: Deine gekaufte Namensfarbe siehst du jetzt selbst mit F5 und in der Spielerliste (Tab), und sie wird nach dem Kauf gleich angelegt. Verbessert: Der FPS-Boost lädt Mods zuverlässiger, \"Maximum\" läuft ohne FPS-Grenze, und Minecraft nutzt standardmäßig die starke Grafikkarte.",
-  "signature": "gQOSJeUbOK/9YM5cHYmyk7gRjMABG4D6OXXlOjASQMHK0OQZEB4T7vA7T33GNtdA6whxOyBDNde5UtrKmNmkBw=="
+  "version": "pre-107",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-107/Drolla_Client_v_pre-107.zip",
+  "sha256": "2729c1f86fe54c8dc10a18d441f92b3ca5afda772158fce01409ca599c95517f",
+  "notes": "Weniger Ruckler in Minecraft 26.4 und 26.4.1: Das Spiel wird beim Aufräumen des Speichers nicht mehr spürbar angehalten.\nDrolla Boost 0.8.6: mehr FPS, vor allem im Wald und beim Fliegen.\n'Blätter sparen' wirkt jetzt auch zusammen mit Sodium. Ausschalten kannst du es im Spiel mit F9.",
+  "signature": "ixxpw6Mnb3NjCniEgTwHQboFZ8Bi/8GPGxNxzDyTtgTLu9voOquGQwT6otcinchkWbq9T0mG4WSurrM09GUACA=="
 }
