@@ -1,7 +1,7 @@
 {
-  "version": "pre-108",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-108/Drolla_Client_v_pre-108.zip",
-  "sha256": "60f6c9234a7217deb945b2fe49be49bd6ffffde810bea32a95729213cf20bd5e",
-  "notes": "Drolla startet schneller und läuft flüssiger: Seiten öffnen sich zügiger und beim Scrollen ruckelt es deutlich weniger.\nIm Task-Manager steht jetzt 'Drolla Client' statt Java. Alte Verknüpfungen stellen sich beim ersten Start von selbst um.",
-  "signature": "kK9fk8PDAIdRSCzVE5USRmMTbuwwU+6DSrFc+c0NmiMsPIiz3KuE2CAXO4KwiGj0Bhz/iiUcsbRkif1XltqUAQ=="
+  "version": "pre-109",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-109/Drolla_Client_v_pre-109.zip",
+  "sha256": "4ba9b4144298239dcf9918520b47173515bc000f5be156834bd91da473357834",
+  "notes": "Sicherer Chat: Der Sicherheitscode ist jetzt 40 Ziffern lang. Hat ein Freund einen neuen Schlüssel, wird erst nach deiner Bestätigung wieder gesendet. Bis dein Freund auch aktualisiert hat, zeigt ihr verschiedene Codes.\nGespeicherte Konten bleiben erhalten, auch wenn ihre Datei beim Start kurz gesperrt ist.\nSehr langsame Server halten die Serverliste nicht mehr auf.",
+  "signature": "D0Tlo/OPSGxT6SwtjHW/nC5YJP0SVi585Kgn3AQNdulw6ZJ2BPX7jVkOo+41sfqFv05KIN76hbg5ch/p96icBw=="
 }
