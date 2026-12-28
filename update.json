@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.4/Drolla_Client_v1.0.4.zip",
-  "sha256": "2b9dfa1715567ad6f7ab80a186844dd8002ceb3edbc64d929dc6f5d20763e8f4",
-  "notes": "Drolla Boost 1.0.3 für Minecraft 26.4 und 26.4.1: deutlich weniger Hänger beim Erkunden neuer Gebiete.\nDie Einstellungen im Client öffnen sich schneller.",
-  "signature": "DRIMQThoYfh2hE8e0OkzJTvNx5UaEYSPg/sB+2P4I7zLewekNy2zE56V8+3EIE/Y0YZYswhcvpLkqIFsbcCwBg=="
+  "version": "1.0.5",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.5/Drolla_Client_v1.0.5.zip",
+  "sha256": "a8c8ea82e0f720268e705b73c9941e072eed9b6029ee939d5eb617a4847e0c22",
+  "notes": "Neu: 600 neue Cosmetics im Shop (160 Hüte, 140 für den Rücken, 140 für die Schulter und 160 Haustiere)\nNeu: Emote Streicheln, damit kannst du dein Haustier streicheln (gratis)\nSchneller: Die Figuren im Shop laden deutlich schneller\nSicherer: Mehr Schutz im Launcher und auf dem Server",
+  "signature": "HmsLzTUXFASkk/dJNZUOuZFfIMK8yjLqqPTsTq4GXKgV/JjyKyKrXHVNk/522aJIv03sPmQIFMdXom2KAcI9AQ=="
 }
