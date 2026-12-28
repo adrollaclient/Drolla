@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.2/Drolla_Client_v1.0.2.zip",
-  "sha256": "6521f3b71a41fa9a50260b082900fe54de9fe446fbdc110c4aa7fa83b9df7ef5",
-  "notes": "Neu: Drolla Boost 1.0.1 für Minecraft 26.4 und 26.4.1.\nDer Himmel wird nur noch dort gezeichnet, wo man ihn sieht. Das spart der Grafikkarte etwas Arbeit, das Bild bleibt gleich.",
-  "signature": "HKg1Eyi9Cun66IXbACIcN8XF5z3lwCXrf6ePQYvV2ADBnJrzNDkA7/IAtc7CgIMvLcv6T5CmXQ/t/HOgLqefCA=="
+  "version": "1.0.3",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v1.0.3/Drolla_Client_v1.0.3.zip",
+  "sha256": "7485fcdeb41ed2e3c9b94014f90eb966d3334034e8c3e2c8bc42bc3d342596e7",
+  "notes": "Neu: Minecraft startet deutlich schneller. 26.4.1 ist auf dem Test-PC nach rund 20 statt 32 Sekunden im Menü. Das volle Tempo kommt nach dem ersten Spielen, dafür legt Drolla einen Zwischenspeicher an (etwa 240 MB pro Version, höchstens zwei Versionen).\nNeu: Minecraft-Einstellungen speichern und laden (Setup > Spiel). Sichtweite, Ton, Tasten und mehr einmal speichern und in jedem Profil und jeder Version wieder laden.\nDrolla Boost 1.0.2 für Minecraft 26.4 und 26.4.1: schnellerer Start, Menüs brauchen weniger Prozessorzeit.\nDas Drolla-Fenster öffnet sich schneller.",
+  "signature": "N/yvqM7+sDsZs+GbCY3gpH4IjlIeNDM2mtQCQzFWb7x/+f8Xm6cEdWb+M+/sirkl6ZHsDR8cbXmn/oph2PNTBQ=="
 }
